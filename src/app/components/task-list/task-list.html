@@ -1,0 +1,25 @@
+<div>
+  <h1>Lista de Tareas</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Titulo</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let task of tasks">
+        <th>{{ task.id }}</th>
+        <td>{{ task.title }}</td>
+        <td>{{ task.completed? 'Completado' : 'Pendiente' }}</td>
+        <td>
+          <button type="button">Ver</button>
+          <button type="button">Editar</button>
+          <button type="button">Borrar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
